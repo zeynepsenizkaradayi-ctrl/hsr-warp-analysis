@@ -1,0 +1,65 @@
+﻿record_id,warp_type,item_name,warps_to_5star,featured,game_version,banner_phase,patch_note
+1,Character Event Warp,Silver Wolf LV.999,37,1,4.7,1,
+2,Character Event Warp,Silver Wolf LV.999,72,1,4.7,1,
+3,Character Event Warp,Yao Guang,15,1,4.7,1,
+4,Character Event Warp,Yao Guang,8,1,4.7,1,
+5,Character Event Warp,Aeon ★ Aha,77,1,4.7,1,
+6,Character Event Warp,Aeon ★ Aha,76,1,4.7,1,
+7,Character Event Warp,Silver Wolf,49,0,4.7,1,
+8,Character Event Warp,Aeon ★ Aha,57,1,4.7,1,
+9,Character Event Warp,Argenti,77,0,4.6,2,
+10,Character Event Warp,Pearl,56,1,4.6,2,
+11,Character Event Warp,Welt,74,0,4.6,2,
+12,Character Event Warp,Robin • Summeretto,75,1,4.5,1,
+13,Character Event Warp,Silver Wolf,19,0,4.5,1,
+14,Character Event Warp,Robin • Summeretto,76,1,4.5,1,
+15,Character Event Warp,Robin • Summeretto,78,1,4.5,1,
+16,Character Event Warp,Silver Wolf,77,0,4.4,2,
+17,Character Event Warp,Himeko • Nova,74,1,4.4,2,
+18,Character Event Warp,Himeko • Nova,45,1,4.4,2,
+19,Character Event Warp,Cerydra,74,1,4.4,2,
+20,Character Event Warp,Himeko • Nova,41,1,4.4,,
+21,Character Event Warp,Fu Xuan,57,0,4.4,,Likely Himeko • Nova banner. Version inferred from recollection.
+22,Character Event Warp,Phainon,66,1,4.3,2,
+23,Character Event Warp,Yunli,79,0,4.3,2,
+24,Character Event Warp,Phainon,74,1,4.3,2,
+25,Character Event Warp,Phainon,4,1,4.3,2,
+26,Character Event Warp,Fu Xuan,77,0,4.3,2,
+27,Character Event Warp,Phainon,76,1,4.3,2,
+28,Character Event Warp,Blade,76,0,4.3,2,
+29,Character Event Warp,Yao Guang,67,1,4.3,1,
+30,Character Event Warp,Silver Wolf,79,0,4.3,1,
+31,Character Event Warp,Mortenax Blade,77,1,4.3,1,
+32,Character Event Warp,Tribbie,53,1,4.2,2,
+33,Character Event Warp,Himeko,79,0,4.2,2,
+34,Character Event Warp,Silver Wolf LV.999,77,1,4.2,1,
+35,Character Event Warp,Ashveil,47,1,4.1,,
+36,Character Event Warp,Hyacine,64,1,4.1,1,
+37,Character Event Warp,Seele,41,0,4.1,1,
+38,Character Event Warp,Evernight,77,1,4.0,1,
+39,Character Event Warp,Sunday,80,1,3.8,3,
+40,Character Event Warp,Himeko,77,0,3.7,2,
+41,Character Event Warp,Phainon,62,1,3.7,2,
+42,Character Event Warp,Phainon,42,1,3.7,2,
+43,Character Event Warp,Mydei,8,1,3.7,2,
+44,Character Event Warp,Cyrene,75,1,3.7,2,
+45,Character Event Warp,Phainon,77,1,3.7,2,
+46,Light Cone Event Warp,When She Decided to See,24,1,4.7,1,Yao Guang signature Light Cone.
+47,Light Cone Event Warp,But the Battle Isn't Over,40,0,4.7,1,Non-featured result between two Version 4.7 Phase 1 acquisitions.
+48,Light Cone Event Warp,"Upon the First Echo of ""Aha""",13,1,4.7,1,Aeon ★ Aha signature Light Cone.
+49,Light Cone Event Warp,The Finale of a Lie,68,1,4.5,2,Ashveil signature Light Cone.
+50,Light Cone Event Warp,Long May Rainbows Adorn the Sky,33,1,4.5,1,Hyacine signature Light Cone.
+51,Light Cone Event Warp,A Star That Lights the Night,70,1,4.4,,Himeko • Nova signature Light Cone. Available in both phases.
+52,Light Cone Event Warp,Welcome to the Cosmic City,67,1,4.2,1,Silver Wolf LV.999 signature Light Cone.
+53,Light Cone Event Warp,To Evernight's Stars,70,1,4.0,1,Evernight signature Light Cone.
+54,Light Cone Event Warp,Thus Burns the Dawn,67,1,3.7,2,Likely Phainon rerun in Version 3.7. Inferred from record order and banner dates.
+55,Fate[UBW] Character Warp,Saber,7,1,4.4,,Fate[UBW] collaboration. Version based on player recollection.
+56,Fate[UBW] Light Cone Warp,A Thankless Coronation,70,1,4.4,,Saber signature Light Cone. Version based on player recollection.
+57,Stellar Warp,Clara,74,,,,
+58,Stellar Warp,Moment of Victory,21,,,,
+59,Stellar Warp,But the Battle Isn't Over,4,,,,
+60,Stellar Warp,Welt,17,,,,
+61,Stellar Warp,Sleep Like the Dead,76,,,,
+62,Stellar Warp,Bailu,74,,,,
+63,Stellar Warp,Clara,8,,,,
+64,Stellar Warp,But the Battle Isn't Over,76,,,,
